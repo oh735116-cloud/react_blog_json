@@ -1,0 +1,125 @@
+:root {
+  color-scheme: light;
+  font-family:
+    Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", "Noto Sans KR", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --page: #f5f4f0;
+  --surface: #ffffff;
+  --surface-subtle: #eeece6;
+  --ink: #17171c;
+  --ink-soft: #5f606b;
+  --ink-faint: #898a94;
+  --line: #deddd7;
+  --line-strong: #c8c7c0;
+  --accent: #5b57d9;
+  --accent-strong: #4641be;
+  --accent-soft: #e8e6ff;
+  --warm: #c94f3a;
+  --warm-soft: #fbe4dd;
+  --shadow-soft: 0 18px 44px rgb(27 24 47 / 8%);
+  --content-width: 1320px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--page);
+  color: var(--ink);
+}
+
+body,
+button,
+input,
+select {
+  font: inherit;
+}
+
+button,
+input,
+select {
+  color: inherit;
+}
+
+button,
+select {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+a,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid var(--warm);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #16161a;
+    --surface: #202026;
+    --surface-subtle: #292930;
+    --ink: #f4f3ef;
+    --ink-soft: #b8b7c0;
+    --ink-faint: #888893;
+    --line: #35353d;
+    --line-strong: #474750;
+    --accent: #9d98ff;
+    --accent-strong: #b4b0ff;
+    --accent-soft: #302e57;
+    --warm: #ff8e78;
+    --warm-soft: #472c2a;
+    --shadow-soft: 0 18px 44px rgb(0 0 0 / 24%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

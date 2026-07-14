@@ -1,0 +1,72 @@
+.backdrop {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: grid;
+  padding: 1.25rem;
+  place-items: center;
+  background: rgb(23 23 28 / 58%);
+}
+
+.modal {
+  position: static;
+  width: min(100%, 28rem);
+  margin: 0;
+  padding: clamp(2rem, 6vw, 3rem);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 28px 80px rgb(23 23 28 / 24%);
+  text-align: center;
+}
+
+.mark {
+  display: grid;
+  width: 54px;
+  aspect-ratio: 1;
+  margin: 0 auto 1.2rem;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 1.4rem;
+  font-weight: 850;
+}
+
+.kicker {
+  margin: 0 0 0.55rem;
+  color: var(--warm);
+  font-size: 0.68rem;
+  font-weight: 820;
+  letter-spacing: 0.12em;
+}
+
+.modal h2 {
+  margin: 0;
+  font-size: clamp(1.6rem, 5vw, 2.1rem);
+  letter-spacing: -0.04em;
+}
+
+.modal > p:not(.kicker) {
+  margin: 0.8rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.modal button {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 1.6rem;
+  border: 0;
+  border-radius: 0.55rem;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 780;
+}
+
+.modal button:hover {
+  background: var(--accent-strong);
+}
